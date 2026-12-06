@@ -1,1 +1,2 @@
-("Hello World! This is my first python code.")
+name = input("What is your name? ")
+print(f"Hello, {name}! Welcome to my Python repository.")
