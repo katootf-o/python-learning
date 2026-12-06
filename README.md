@@ -1,2 +1,2 @@
-# python-learning
-My python practice and projects.
+name = input("What is your name? ")
+print(f"Hello, {name}! Welcome to my Python repository.")
