@@ -1,2 +1,1 @@
-name = input("What is your name? ")
-print(f"Hello, {name}! Welcome to my Python repository.")
+# My python Learning Journey This repository contains my python practice files.
